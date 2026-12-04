@@ -1,0 +1,387 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Celebrations | Ojwang's Family</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header class="site-header">
+
+    <a href="index.html" class="logo">
+        <span class="logo-symbol">O</span>
+        <span>OJWANG'S FAMILY</span>
+    </a>
+
+    <button class="menu-toggle"
+            aria-label="Open navigation menu"
+            aria-expanded="false">☰</button>
+
+    <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="faith.html">Faith</a>
+        <a href="festivities.html">Festivities</a>
+        <a href="celebrations.html" class="active">Celebrations</a>
+        <a href="about.html">About Us</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+</header>
+
+
+<!-- HERO -->
+<section class="celebrations-hero">
+
+    <div class="celebrations-hero-overlay">
+
+        <span class="section-subtitle">
+            LOVE • HAPPINESS • MEMORIES
+        </span>
+
+        <h1>Celebrating Life Together</h1>
+
+        <p>
+            Every milestone, every achievement and every special
+            occasion deserves a moment of happiness.
+        </p>
+
+        <a href="#celebration-moments" class="celebrations-button">
+            Explore Our Celebrations
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- INTRODUCTION -->
+<section class="celebrations-intro">
+
+    <span class="section-subtitle">OUR SPECIAL MOMENTS</span>
+
+    <h2>Every Moment Deserves to Be Celebrated</h2>
+
+    <p>
+        Life gives us countless reasons to celebrate.
+        From personal achievements to family gatherings,
+        these moments remind us how special it is to share
+        life's journey with the people we love.
+    </p>
+
+</section>
+
+
+<!-- PHOTO GALLERY -->
+<section class="celebration-gallery" id="celebration-moments">
+
+    <div class="celebration-heading">
+
+        <span class="section-subtitle">A COLLECTION OF MEMORIES</span>
+
+        <h2>Our Celebration Gallery</h2>
+
+        <p>Beautiful memories that will remain with us forever.</p>
+
+    </div>
+
+
+    <div class="celebration-photo-grid">
+
+        <!-- FEATURED PHOTO -->
+        <div class="celebration-photo celebration-featured">
+
+            <img src="images/celebration-1.jpg"
+                 alt="Ojwang family celebration memory">
+
+            <div class="celebration-caption">
+                <span>01</span>
+                <h3>Moments of Joy</h3>
+                <p>Happiness is even better when shared.</p>
+            </div>
+
+        </div>
+
+
+        <!-- PHOTO 2 -->
+        <div class="celebration-photo">
+
+            <img src="images/celebration-2.jpg"
+                 alt="Ojwang family special occasion">
+
+            <div class="celebration-caption">
+                <span>02</span>
+                <h3>Special Occasions</h3>
+                <p>Making every moment count.</p>
+            </div>
+
+        </div>
+
+
+        <!-- PHOTO 3 -->
+        <div class="celebration-photo">
+
+            <img src="images/celebration-3.jpg"
+                 alt="Ojwang family memorable celebration">
+
+            <div class="celebration-caption">
+                <span>03</span>
+                <h3>Precious Memories</h3>
+                <p>Memories worth keeping forever.</p>
+            </div>
+
+        </div>
+
+
+        <!-- PHOTO 4 -->
+        <div class="celebration-photo">
+
+            <img src="images/celebration-4.jpg"
+                 alt="Ojwang family celebration moment">
+
+            <div class="celebration-caption">
+                <span>04</span>
+                <h3>Celebrating Together</h3>
+                <p>One family, countless beautiful memories.</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- CELEBRATION MESSAGE -->
+<section class="celebrations-message">
+
+    <div class="celebrations-message-content">
+
+        <span class="section-subtitle">A FAMILY THAT CELEBRATES TOGETHER</span>
+
+        <h2>Our Greatest Memories Are Made Together</h2>
+
+        <p>
+            Every birthday, achievement, gathering and milestone
+            adds another beautiful chapter to our family story.
+            May we continue celebrating one another, appreciating
+            every blessing and making memories that last a lifetime.
+        </p>
+
+        <div class="celebrations-decoration">✦ ✦ ✦</div>
+
+    </div>
+
+</section>
+
+
+<!-- MUSIC PLAYER -->
+<section class="celebration-music">
+
+    <span class="section-subtitle">MUSIC AND MEMORIES</span>
+
+    <h2>Let the Celebration Continue</h2>
+
+    <p>
+        Enjoy the music as you revisit our special family moments.
+    </p>
+
+
+    <div class="celebration-player">
+
+        <div class="celebration-music-art">
+            ♫
+        </div>
+
+        <div class="celebration-music-info">
+
+            <h3>Celebration Moments</h3>
+
+            <p>Ojwang's Family Music Collection</p>
+
+        </div>
+
+
+        <button type="button"
+                id="celebrationPlayButton"
+                class="celebration-play-button"
+                aria-label="Play celebration music">
+
+            <span id="celebrationPlayIcon">▶</span>
+
+        </button>
+
+
+        <div class="celebration-progress">
+
+            <span id="celebrationCurrentTime">0:00</span>
+
+            <input type="range"
+                   id="celebrationProgress"
+                   min="0"
+                   max="100"
+                   value="0"
+                   step="0.1"
+                   aria-label="Music progress">
+
+            <span id="celebrationDuration">0:00</span>
+
+        </div>
+
+
+        <div class="celebration-equalizer">
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+
+    </div>
+
+
+    <audio id="celebrationMusic" preload="metadata" loop>
+        <source src="music/celebrations.mp3" type="audio/mpeg">
+        Your browser does not support audio playback.
+    </audio>
+
+</section>
+
+
+<!-- FOOTER -->
+<footer class="site-footer">
+
+    <div class="footer-content">
+
+        <h2>OJWANG'S FAMILY</h2>
+
+        <p>
+            Together in love, united in memories,
+            forever one family.
+        </p>
+
+        <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="faith.html">Faith</a>
+            <a href="festivities.html">Festivities</a>
+            <a href="celebrations.html">Celebrations</a>
+        </div>
+
+        <p class="footer-copyright">
+            &copy; <span class="copyright-year"></span>
+            Ojwang's Family. All Rights Reserved.
+        </p>
+
+    </div>
+
+</footer>
+
+
+<!-- CELEBRATION MUSIC SCRIPT -->
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+    const music = document.getElementById("celebrationMusic");
+    const button = document.getElementById("celebrationPlayButton");
+    const icon = document.getElementById("celebrationPlayIcon");
+    const progress = document.getElementById("celebrationProgress");
+    const current = document.getElementById("celebrationCurrentTime");
+    const duration = document.getElementById("celebrationDuration");
+    const equalizer = document.querySelector(".celebration-equalizer");
+
+    if (!music || !button) return;
+
+    music.volume = 0.4;
+
+    function formatTime(seconds) {
+
+        if (!Number.isFinite(seconds)) return "0:00";
+
+        const minutes = Math.floor(seconds / 60);
+        const remaining = Math.floor(seconds % 60);
+
+        return minutes + ":" + String(remaining).padStart(2, "0");
+    }
+
+    function updatePlayer() {
+
+        icon.textContent = music.paused ? "▶" : "Ⅱ";
+
+        button.setAttribute(
+            "aria-label",
+            music.paused ? "Play celebration music" : "Pause celebration music"
+        );
+
+        equalizer.classList.toggle("playing", !music.paused);
+    }
+
+    // ATTEMPT AUTOMATIC PLAYBACK WHEN PAGE OPENS
+    music.play().catch(function () {
+        console.log("Autoplay blocked. Press Play to listen.");
+    });
+
+    // PLAY AND PAUSE
+    button.addEventListener("click", function () {
+
+        if (music.paused) {
+
+            music.play().catch(function () {
+                alert("Please check that celebrations.mp3 is inside your music folder.");
+            });
+
+        } else {
+
+            music.pause();
+
+        }
+
+    });
+
+    // SONG DURATION
+    music.addEventListener("loadedmetadata", function () {
+        duration.textContent = formatTime(music.duration);
+    });
+
+    // PLAYBACK PROGRESS
+    music.addEventListener("timeupdate", function () {
+
+        current.textContent = formatTime(music.currentTime);
+
+        if (Number.isFinite(music.duration) && music.duration > 0) {
+            progress.value = (music.currentTime / music.duration) * 100;
+        }
+
+    });
+
+    // SEEK THROUGH THE SONG
+    progress.addEventListener("input", function () {
+
+        if (Number.isFinite(music.duration) && music.duration > 0) {
+            music.currentTime = (progress.value / 100) * music.duration;
+        }
+
+    });
+
+    music.addEventListener("play", updatePlayer);
+    music.addEventListener("pause", updatePlayer);
+
+    updatePlayer();
+
+});
+</script>
+
+<script src="script.js"></script>
+
+</body>
+</html>

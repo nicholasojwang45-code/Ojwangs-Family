@@ -1,0 +1,254 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Ojwang's Family</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<header class="site-header">
+    <a href="index.html" class="logo">
+        <span class="logo-symbol">O</span>
+        <span>OJWANG'S FAMILY</span>
+    </a>
+
+    <button class="menu-toggle" aria-label="Open navigation menu" aria-expanded="false">☰</button>
+
+    <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="faith.html">Faith</a>
+        <a href="festivities.html">Festivities</a>
+        <a href="celebrations.html">Celebrations</a>
+        <a href="about.html">About Us</a>
+        <a href="contact.html" class="active">Contact</a>
+    </nav>
+</header>
+
+<main>
+
+    <section class="contact-hero">
+        <div class="contact-hero-overlay"></div>
+
+        <div class="contact-hero-content">
+            <span class="contact-small-title">WE WOULD LOVE TO HEAR FROM YOU</span>
+            <h1>Let's Stay Connected</h1>
+            <p>
+                Family is about love, connection and togetherness.
+                Reach out and share a message with us.
+            </p>
+        </div>
+    </section>
+
+    <section class="contact-intro">
+        <span class="contact-label">GET IN TOUCH</span>
+        <h2>Every Connection Matters</h2>
+        <p>
+            Whether you have a question, a suggestion, a family memory
+            or simply want to say hello, this is the place to reach us.
+        </p>
+    </section>
+
+    <section class="contact-section">
+
+        <div class="contact-information">
+
+            <span class="contact-label">OUR FAMILY CONNECTION</span>
+            <h2>Let's Keep in Touch</h2>
+
+            <p class="contact-description">
+                We value every message and appreciate everyone who
+                takes time to connect with our family.
+            </p>
+
+            <div class="contact-info-card">
+                <div class="contact-icon">♡</div>
+                <div>
+                    <h3>Family</h3>
+                    <p>Ojwang's Family</p>
+                </div>
+            </div>
+
+            <div class="contact-info-card">
+                <div class="contact-icon">✉</div>
+                <div>
+                    <h3>Send a Message</h3>
+                    <p>Use the contact form to write to us.</p>
+                </div>
+            </div>
+
+            <div class="contact-info-card">
+                <div class="contact-icon">✦</div>
+                <div>
+                    <h3>Our Values</h3>
+                    <p>Love, unity, faith and togetherness.</p>
+                </div>
+            </div>
+
+            <div class="contact-quote">
+                "A family connected by love remains connected
+                through every season of life."
+            </div>
+
+        </div>
+
+        <div class="contact-form-container">
+
+            <span class="contact-label">WRITE TO US</span>
+            <h2>Send Us a Message</h2>
+
+            <form class="family-contact-form" id="familyContactForm">
+
+                <div class="contact-form-row">
+
+                    <div class="contact-field">
+                        <label for="contactName">Your Name</label>
+                        <input
+                            type="text"
+                            id="contactName"
+                            name="name"
+                            placeholder="Enter your name"
+                            required>
+                    </div>
+
+                    <div class="contact-field">
+                        <label for="contactEmail">Email Address</label>
+                        <input
+                            type="email"
+                            id="contactEmail"
+                            name="email"
+                            placeholder="Enter your email"
+                            required>
+                    </div>
+
+                </div>
+
+                <div class="contact-field">
+                    <label for="contactSubject">Subject</label>
+                    <input
+                        type="text"
+                        id="contactSubject"
+                        name="subject"
+                        placeholder="What is your message about?"
+                        required>
+                </div>
+
+                <div class="contact-field">
+                    <label for="contactMessage">Your Message</label>
+                    <textarea
+                        id="contactMessage"
+                        name="message"
+                        rows="6"
+                        placeholder="Write your message here..."
+                        required></textarea>
+                </div>
+
+                <button type="submit" class="contact-submit-button">
+                    Send Message <span>💻</span>
+                </button>
+
+                <p class="contact-form-note">
+                    Thank you for keeping our family connected.
+                </p>
+
+            </form>
+
+        </div>
+
+    </section>
+
+    <section class="contact-closing">
+        <div class="contact-closing-content">
+            <span>OJWANG'S FAMILY</span>
+
+            <h2>Distance Cannot Separate Hearts Connected by Love.</h2>
+
+            <p>
+                Thank you for being part of our story.
+                Together, we continue building beautiful memories.
+            </p>
+
+            <a href="gallery.html" class="contact-gallery-button">
+                Explore Our Memories
+            </a>
+        </div>
+    </section>
+
+</main>
+
+<footer class="site-footer">
+    <div class="footer-content">
+
+        <h2>OJWANG'S FAMILY</h2>
+
+        <p>United by Love. Strengthened by Faith. Connected Forever.</p>
+
+        <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="about.html">About Us</a>
+            <a href="contact.html">Contact</a>
+        </div>
+
+        <p class="copyright">
+            © <span class="copyright-year"></span>
+            Ojwang's Family. All Rights Reserved.
+        </p>
+
+    </div>
+</footer>
+
+<script src="script.js"></script>
+
+<!-- WHATSAPP PRIVATE MESSAGE CONNECTION -->
+<script>
+
+document.getElementById("familyContactForm").addEventListener("submit", function(event) {
+
+    event.preventDefault();
+
+    // REPLACE THIS WITH YOUR WHATSAPP NUMBER
+    // Example: 254712345678
+    const myWhatsAppNumber = "254798728946";
+
+    const name = document.getElementById("contactName").value.trim();
+    const email = document.getElementById("contactEmail").value.trim();
+    const subject = document.getElementById("contactSubject").value.trim();
+    const message = document.getElementById("contactMessage").value.trim();
+
+    if (!name || !email || !subject || !message) {
+        alert("Please complete all fields.");
+        return;
+    }
+
+    const whatsappMessage =
+`NEW MESSAGE FROM OJWANG'S FAMILY WEBSITE
+
+Name: ${name}
+Email: ${email}
+
+Subject: ${subject}
+
+Message:
+${message}`;
+
+    const whatsappURL =
+        "https://wa.me/" + myWhatsAppNumber +
+        "?text=" + encodeURIComponent(whatsappMessage);
+
+    window.open(whatsappURL, "_blank", "noopener,noreferrer");
+
+});
+
+</script>
+
+</body>
+</html>

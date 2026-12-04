@@ -1,0 +1,383 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Festivities | Ojwang's Family</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header class="site-header">
+
+    <a href="index.html" class="logo">
+        <span class="logo-symbol">O</span>
+        <span>OJWANG'S FAMILY</span>
+    </a>
+
+    <button class="menu-toggle" aria-label="Open navigation menu"
+        aria-expanded="false">☰</button>
+
+    <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="faith.html">Faith</a>
+        <a href="festivities.html" class="active">Festivities</a>
+        <a href="celebrations.html">Celebrations</a>
+        <a href="about.html">About Us</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+</header>
+
+
+<!-- FESTIVITIES HERO -->
+<section class="festivities-hero">
+
+    <div class="festivities-hero-overlay">
+
+        <span class="section-subtitle">JOY • LOVE • TOGETHERNESS</span>
+
+        <h1>Our Family Festivities</h1>
+
+        <p>
+            Celebrating beautiful moments, creating lasting memories
+            and enjoying the blessing of being together.
+        </p>
+
+        <a href="#festive-moments" class="festivities-button">
+            Explore Our Moments
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- INTRODUCTION -->
+<section class="festivities-intro">
+
+    <span class="section-subtitle">SPECIAL MOMENTS</span>
+
+    <h2>Life Is More Beautiful When We Celebrate Together</h2>
+
+    <p>
+        Every festive season gives us another reason to come together,
+        share happiness, appreciate one another and create memories
+        that remain in our hearts forever.
+    </p>
+
+</section>
+
+
+<!-- PHOTO GALLERY -->
+<section class="festive-gallery" id="festive-moments">
+
+    <div class="festive-heading">
+
+        <span class="section-subtitle">OUR MEMORIES</span>
+
+        <h2>Moments Worth Remembering</h2>
+
+        <p>A collection of special moments from our family.</p>
+
+    </div>
+
+
+    <div class="festive-photo-grid">
+
+        <!-- FEATURED IMAGE -->
+        <div class="festive-photo festive-featured">
+
+            <img src="images/festive-1.jpg"
+                 alt="Ojwang family festive memory">
+
+            <div class="festive-photo-caption">
+                <span>01</span>
+                <h3>Beautiful Togetherness</h3>
+                <p>Moments that bring us closer.</p>
+            </div>
+
+        </div>
+
+
+        <!-- SECOND IMAGE -->
+        <div class="festive-photo">
+
+            <img src="images/festive-2.jpg"
+                 alt="Ojwang family celebration">
+
+            <div class="festive-photo-caption">
+                <span>02</span>
+                <h3>Sharing Happiness</h3>
+                <p>Smiles that make every moment special.</p>
+            </div>
+
+        </div>
+
+
+        <!-- THIRD IMAGE -->
+        <div class="festive-photo">
+
+            <img src="images/festive-3.jpg"
+                 alt="Ojwang family festive occasion">
+
+            <div class="festive-photo-caption">
+                <span>03</span>
+                <h3>Precious Memories</h3>
+                <p>Memories we will always treasure.</p>
+            </div>
+
+        </div>
+
+
+        <!-- FOURTH IMAGE -->
+        <div class="festive-photo">
+
+            <img src="images/festive-4.jpg"
+                 alt="Ojwang family special festive moment">
+
+            <div class="festive-photo-caption">
+                <span>04</span>
+                <h3>Celebrating Life</h3>
+                <p>Every moment together is a blessing.</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- FAMILY MESSAGE -->
+<section class="festivities-message">
+
+    <div class="festivities-message-content">
+
+        <span class="section-subtitle">OUR FAMILY • OUR JOY</span>
+
+        <h2>Every Celebration Tells a Story</h2>
+
+        <p>
+            Beyond the decorations, gifts and celebrations,
+            the greatest gift is having one another.
+            May our family continue to grow in love,
+            happiness, peace and unity.
+        </p>
+
+        <div class="festivities-decoration">✦ ✦ ✦</div>
+
+    </div>
+
+</section>
+
+
+<!-- MUSIC PLAYER -->
+<section class="festive-music">
+
+    <span class="section-subtitle">CELEBRATION SOUNDTRACK</span>
+
+    <h2>Music for Our Happy Moments</h2>
+
+    <p>
+        Enjoy beautiful music as you explore our family festivities.
+    </p>
+
+
+    <div class="festive-player">
+
+        <div class="festive-music-art">
+            ♫
+        </div>
+
+        <div class="festive-music-info">
+
+            <h3>Festive Moments</h3>
+
+            <p>Ojwang's Family Music Collection</p>
+
+        </div>
+
+
+        <button type="button"
+                id="festivePlayButton"
+                class="festive-play-button"
+                aria-label="Play festive music">
+
+            <span id="festivePlayIcon">▶</span>
+
+        </button>
+
+
+        <div class="festive-progress">
+
+            <span id="festiveCurrentTime">0:00</span>
+
+            <input type="range"
+                   id="festiveProgress"
+                   min="0"
+                   max="100"
+                   value="0"
+                   step="0.1"
+                   aria-label="Music progress">
+
+            <span id="festiveDuration">0:00</span>
+
+        </div>
+
+
+        <div class="festive-equalizer">
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+
+    </div>
+
+
+    <audio id="festiveMusic" preload="metadata" loop>
+        <source src="music/festive.mp3" type="audio/mpeg">
+        Your browser does not support audio playback.
+    </audio>
+
+</section>
+
+
+<!-- FOOTER -->
+<footer class="site-footer">
+
+    <div class="footer-content">
+
+        <h2>OJWANG'S FAMILY</h2>
+
+        <p>
+            Together in love, united in memories,
+            forever one family.
+        </p>
+
+        <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="faith.html">Faith</a>
+            <a href="festivities.html">Festivities</a>
+            <a href="celebrations.html">Celebrations</a>
+        </div>
+
+        <p class="footer-copyright">
+            &copy; <span class="copyright-year"></span>
+            Ojwang's Family. All Rights Reserved.
+        </p>
+
+    </div>
+
+</footer>
+
+
+<!-- MUSIC AND PLAYER SCRIPT -->
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+    const music = document.getElementById("festiveMusic");
+    const button = document.getElementById("festivePlayButton");
+    const icon = document.getElementById("festivePlayIcon");
+    const progress = document.getElementById("festiveProgress");
+    const current = document.getElementById("festiveCurrentTime");
+    const duration = document.getElementById("festiveDuration");
+    const equalizer = document.querySelector(".festive-equalizer");
+
+    if (!music || !button) return;
+
+    music.volume = 0.4;
+
+    function formatTime(seconds) {
+
+        if (!Number.isFinite(seconds)) return "0:00";
+
+        const minutes = Math.floor(seconds / 60);
+        const remaining = Math.floor(seconds % 60);
+
+        return minutes + ":" + String(remaining).padStart(2, "0");
+    }
+
+    function updatePlayer() {
+
+        icon.textContent = music.paused ? "▶" : "Ⅱ";
+
+        button.setAttribute(
+            "aria-label",
+            music.paused ? "Play festive music" : "Pause festive music"
+        );
+
+        equalizer.classList.toggle("playing", !music.paused);
+    }
+
+    // TRY AUTOMATIC PLAYBACK WHEN THE PAGE OPENS
+    music.play().catch(function () {
+        console.log("Autoplay blocked. Press the Play button to listen.");
+    });
+
+    // PLAY AND PAUSE
+    button.addEventListener("click", function () {
+
+        if (music.paused) {
+
+            music.play().catch(function () {
+                alert("Check that festive.mp3 is inside your music folder.");
+            });
+
+        } else {
+
+            music.pause();
+
+        }
+
+    });
+
+    // DURATION
+    music.addEventListener("loadedmetadata", function () {
+        duration.textContent = formatTime(music.duration);
+    });
+
+    // PROGRESS
+    music.addEventListener("timeupdate", function () {
+
+        current.textContent = formatTime(music.currentTime);
+
+        if (Number.isFinite(music.duration) && music.duration > 0) {
+            progress.value = (music.currentTime / music.duration) * 100;
+        }
+
+    });
+
+    // SEEK
+    progress.addEventListener("input", function () {
+
+        if (Number.isFinite(music.duration) && music.duration > 0) {
+            music.currentTime = (progress.value / 100) * music.duration;
+        }
+
+    });
+
+    music.addEventListener("play", updatePlayer);
+    music.addEventListener("pause", updatePlayer);
+
+    updatePlayer();
+
+});
+</script>
+
+<script src="script.js"></script>
+
+</body>
+</html>

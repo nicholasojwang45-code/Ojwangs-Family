@@ -1,0 +1,549 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Family Dashboard | Ojwang's Family</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            margin: 0;
+            background: #0b1220;
+            color: #f5f1e8;
+            font-family: 'Montserrat', sans-serif;
+        }
+
+        .dashboard-container {
+            width: 90%;
+            max-width: 1250px;
+            margin: 35px auto;
+        }
+
+        /* WELCOME SECTION */
+        .dashboard-welcome {
+            min-height: 300px;
+            padding: 45px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            border-radius: 20px;
+            background:
+                linear-gradient(90deg, rgba(7,15,29,.95), rgba(7,15,29,.55)),
+                url('images/family-background.jpg') center/cover;
+            border: 1px solid rgba(212,175,103,.35);
+            box-shadow: 0 15px 40px rgba(0,0,0,.3);
+        }
+
+        .dashboard-welcome h1 {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: clamp(35px, 5vw, 55px);
+            color: #e0bd78;
+            margin: 10px 0;
+        }
+
+        .dashboard-welcome p {
+            max-width: 650px;
+            line-height: 1.8;
+            color: #eee7d9;
+        }
+
+        .name-entry {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 18px;
+        }
+
+        .name-entry input {
+            padding: 13px 16px;
+            max-width: 280px;
+            width: 100%;
+            border-radius: 7px;
+            border: 1px solid #c9a45e;
+            background: #fff;
+            color: #172033;
+            font-family: inherit;
+        }
+
+        .name-entry button {
+            padding: 13px 22px;
+            background: #c9a45e;
+            color: #101827;
+            border: none;
+            border-radius: 7px;
+            font-weight: 700;
+            cursor: pointer;
+        }
+
+        .name-entry button:hover {
+            background: #e4c783;
+        }
+
+        /* SECTIONS */
+        .dashboard-section {
+            margin-top: 45px;
+        }
+
+        .dashboard-heading {
+            font-family: 'Cormorant Garamond', serif;
+            color: #dfbb76;
+            font-size: 34px;
+            margin-bottom: 8px;
+        }
+
+        .section-description {
+            color: #b9bdc8;
+            line-height: 1.7;
+            margin-bottom: 22px;
+        }
+
+        /* QUICK LINKS */
+        .quick-links {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+        }
+
+        .quick-card {
+            min-height: 175px;
+            padding: 25px;
+            border-radius: 15px;
+            text-decoration: none;
+            color: #f5f1e8;
+            background: linear-gradient(145deg, #172438, #101a2b);
+            border: 1px solid rgba(212,175,103,.25);
+            transition: .3s ease;
+        }
+
+        .quick-card:hover {
+            transform: translateY(-6px);
+            border-color: #d4af67;
+            box-shadow: 0 12px 28px rgba(0,0,0,.3);
+        }
+
+        .quick-icon {
+            font-size: 34px;
+            margin-bottom: 12px;
+        }
+
+        .quick-card h3 {
+            color: #dfbb76;
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 25px;
+            margin: 5px 0;
+        }
+
+        .quick-card p {
+            color: #c5c9d1;
+            font-size: 13px;
+            line-height: 1.7;
+        }
+
+        /* DASHBOARD PANELS */
+        .dashboard-columns {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 22px;
+        }
+
+        .dashboard-panel {
+            padding: 27px;
+            border-radius: 15px;
+            background: #131f32;
+            border: 1px solid rgba(212,175,103,.22);
+        }
+
+        .dashboard-panel h3 {
+            color: #dfbb76;
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 26px;
+            margin-top: 0;
+        }
+
+        .quote {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 25px;
+            line-height: 1.5;
+            color: #f3e4c2;
+        }
+
+        .quote-author {
+            color: #b8a477;
+            font-size: 13px;
+            margin-top: 12px;
+        }
+
+        /* NOTICEBOARD */
+        .announcement {
+            padding: 13px 0;
+            border-bottom: 1px solid rgba(255,255,255,.09);
+            line-height: 1.7;
+            color: #d3d7df;
+        }
+
+        .announcement:last-child {
+            border-bottom: none;
+        }
+
+        .announcement strong {
+            display: block;
+            color: #dfbb76;
+            margin-bottom: 4px;
+        }
+
+        /* FAMILY THOUGHT */
+        .family-thought {
+            text-align: center;
+            padding: 40px 25px;
+            border-radius: 15px;
+            background: linear-gradient(120deg, #1c2b40, #172033);
+            border: 1px solid rgba(212,175,103,.3);
+        }
+
+        .family-thought h2 {
+            color: #dfbb76;
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 32px;
+        }
+
+        .family-thought p {
+            max-width: 750px;
+            margin: auto;
+            color: #e4e1d9;
+            line-height: 1.9;
+        }
+
+        /* FOOTER */
+        .dashboard-footer {
+            text-align: center;
+            padding: 35px 15px;
+            margin-top: 50px;
+            color: #aeb5c1;
+            border-top: 1px solid rgba(212,175,103,.2);
+            font-size: 13px;
+        }
+
+        /* MOBILE */
+        @media (max-width: 760px) {
+            .dashboard-container {
+                width: 92%;
+                margin-top: 20px;
+            }
+
+            .dashboard-welcome {
+                padding: 28px 22px;
+                min-height: 330px;
+            }
+
+            .dashboard-columns {
+                grid-template-columns: 1fr;
+            }
+
+            .dashboard-heading {
+                font-size: 29px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <header class="site-header">
+
+        <a href="index.html" class="logo">
+            OJWANG'S <span>FAMILY</span>
+        </a>
+
+        <button class="menu-toggle"
+                aria-label="Open navigation"
+                aria-expanded="false">
+            ☰
+        </button>
+
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="dashboard.html" class="active">Dashboard</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="faith.html">Faith</a>
+            <a href="festivities.html">Festivities</a>
+            <a href="celebrations.html">Celebrations</a>
+            <a href="about.html">About Us</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+
+    </header>
+
+
+    <main class="dashboard-container">
+
+        <!-- WELCOME SECTION -->
+        <section class="dashboard-welcome">
+
+            <p id="current-date">WELCOME TO OUR FAMILY SPACE</p>
+
+            <h1>
+                Welcome,
+                <span id="member-name">Family Member</span>!
+            </h1>
+
+            <p>
+                This is your special place to reconnect with family,
+                celebrate our memories, strengthen our faith and keep
+                the spirit of togetherness alive.
+            </p>
+
+            <div class="name-entry">
+
+                <input
+                    type="text"
+                    id="name-input"
+                    placeholder="Enter your family name"
+                >
+
+                <button onclick="saveFamilyName()">
+                    Save Name
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- QUICK LINKS -->
+        <section class="dashboard-section">
+
+            <h2 class="dashboard-heading">
+                Explore Our Family Space
+            </h2>
+
+            <p class="section-description">
+                Everything that keeps our family connected,
+                inspired and united.
+            </p>
+
+            <div class="quick-links">
+
+                <a href="gallery.html" class="quick-card">
+                    <div class="quick-icon">📸</div>
+                    <h3>Family Gallery</h3>
+                    <p>
+                        Explore our family photographs and
+                        precious memories.
+                    </p>
+                </a>
+
+                <a href="faith.html" class="quick-card">
+                    <div class="quick-icon">🙏</div>
+                    <h3>Our Faith</h3>
+                    <p>
+                        Grow spiritually through prayer,
+                        encouragement and faith.
+                    </p>
+                </a>
+
+                <a href="festivities.html" class="quick-card">
+                    <div class="quick-icon">🎊</div>
+                    <h3>Festivities</h3>
+                    <p>
+                        Enjoy special occasions and moments
+                        worth celebrating.
+                    </p>
+                </a>
+
+                <a href="celebrations.html" class="quick-card">
+                    <div class="quick-icon">🎂</div>
+                    <h3>Celebrations</h3>
+                    <p>
+                        Celebrate birthdays, achievements
+                        and milestones together.
+                    </p>
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- ENCOURAGING QUOTES -->
+        <section class="dashboard-section">
+
+            <h2 class="dashboard-heading">
+                A Little Inspiration
+            </h2>
+
+            <p class="section-description">
+                Words to encourage us as we continue growing together.
+            </p>
+
+            <div class="dashboard-columns">
+
+                <div class="dashboard-panel">
+
+                    <h3>Today's Encouraging Quote</h3>
+
+                    <p class="quote">
+                        "Family is not just an important thing.
+                        It is everything."
+                    </p>
+
+                    <p class="quote-author">
+                        A reminder to value the people we call family.
+                    </p>
+
+                </div>
+
+                <div class="dashboard-panel">
+
+                    <h3>Words of Faith</h3>
+
+                    <p class="quote">
+                        "As for me and my house, we will serve the LORD."
+                    </p>
+
+                    <p class="quote-author">
+                        Joshua 24:15
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- FAMILY NOTICEBOARD -->
+        <section class="dashboard-section">
+
+            <h2 class="dashboard-heading">
+                Family Noticeboard
+            </h2>
+
+            <p class="section-description">
+                A special space for family reminders and important information.
+            </p>
+
+            <div class="dashboard-panel">
+
+                <div class="announcement">
+                    <strong>❤️ Stay Connected</strong>
+                    Let us continue checking on one another
+                    and keeping communication alive.
+                </div>
+
+                <div class="announcement">
+                    <strong>🙏 Remember Our Faith</strong>
+                    Let us continue praying for one another
+                    and supporting each other spiritually.
+                </div>
+
+                <div class="announcement">
+                    <strong>📸 Preserve Our Memories</strong>
+                    Keep sharing special photographs and moments
+                    for our family collection.
+                </div>
+
+                <div class="announcement">
+                    <strong>🤝 Keep Our Unity Strong</strong>
+                    Every family member matters. Let us practise
+                    love, patience and respect.
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- FAMILY MESSAGE -->
+        <section class="dashboard-section">
+
+            <div class="family-thought">
+
+                <h2>One Family, One Heart</h2>
+
+                <p>
+                    Our greatest strength is not in how much we have,
+                    but in how much we love, support and stand by one
+                    another. Through every season of life, may our
+                    family remain united in faith, kindness, respect
+                    and unforgettable memories.
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="dashboard-footer">
+
+        <p>
+            &copy; <span class="copyright-year"></span>
+            Ojwang's Family. Together in Love, Faith and Unity.
+        </p>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="script.js"></script>
+
+    <script>
+
+        // Save the family member's name
+        function saveFamilyName() {
+
+            const input = document.getElementById("name-input");
+            const name = input.value.trim();
+
+            if (name === "") {
+                alert("Please enter your name first.");
+                return;
+            }
+
+            localStorage.setItem("ojwangFamilyMemberName", name);
+
+            document.getElementById("member-name").textContent = name;
+
+            input.value = "";
+
+            alert("Welcome to Ojwang's Family, " + name + "!");
+        }
+
+
+        // Load saved name and current date
+        document.addEventListener("DOMContentLoaded", function () {
+
+            const savedName = localStorage.getItem(
+                "ojwangFamilyMemberName"
+            );
+
+            if (savedName) {
+                document.getElementById("member-name").textContent =
+                    savedName;
+            }
+
+            const today = new Date();
+
+            document.getElementById("current-date").textContent =
+                today.toLocaleDateString("en-KE", {
+                    weekday: "long",
+                    year: "numeric",
+                    month: "long",
+                    day: "numeric"
+                });
+
+        });
+
+    </script>
+
+</body>
+</html>
